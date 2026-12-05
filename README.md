@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @starasoft
+- 👋 Hi, I’m Its ME
 - 👀 I’m interested in .Net Desktop Web Web api
 - 🌱 I’m currently learning .Net
 - 💞️ I’m looking to collaborate on ...
