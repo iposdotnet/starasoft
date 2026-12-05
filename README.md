@@ -2,7 +2,7 @@
 - 👀 I’m interested in .Net Desktop Web Web api
 - 🌱 I’m currently learning .Net
 - 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me naumanali001@gmail.com
+- 📫 How to reach me IT ME 
 
 <!---
 starasoft/starasoft is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
